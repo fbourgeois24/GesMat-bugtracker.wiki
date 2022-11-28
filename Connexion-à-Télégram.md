@@ -1,11 +1,12 @@
-![image](https://user-images.githubusercontent.com/87069702/204304219-fc14def3-4c98-4cce-817d-b30416020e86.png)
-
 Télégram est une application de messagerie instantanée (comme whatsapp, messenger,...). 
 Elle peut vous permettre de recevoir des notifications en temps réel.
 Cela peut être utile en cas d’oubli de mot de passe par exemple.
 
 Pour lier votre applicartion Télégram à GesMat :
 1. Si vous ne l’avez pas encore, téléchargez l’application Télégram depuis le store.
+
+<kbd>![image](https://user-images.githubusercontent.com/87069702/204304219-fc14def3-4c98-4cce-817d-b30416020e86.png)</kbd>
+
 2. Dans le champ de recherche, entrez @chatiDrobot et cliquez sur « start »
 
 <kbd>![image](https://user-images.githubusercontent.com/87069702/204304455-07a332dc-520b-4846-8fba-35aa65ab5251.png)</kbd>
