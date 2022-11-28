@@ -1,5 +1,5 @@
 1. Ouvrez votre navigateur web favori
-2. Entrez l’url suivante : [https://gesmat.local](https://gesmat.local).
+2. Entrez l’url suivante : [https://gesmat.local](https://gesmat.local).<br />
 Note : Une connexion en http est possible via
 l’adresse [http://gesmat.local](http://gesmat.local), mais par souci
 de sécurité, une connexion https est toujours préférable.
