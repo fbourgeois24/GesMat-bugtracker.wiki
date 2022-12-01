@@ -3,7 +3,12 @@
 
 <kbd>![Capture d’écran de 2022-12-01 10-52-59](https://user-images.githubusercontent.com/87069702/205025419-44b5923f-34ba-49a1-a22c-b68148d5847b.png)</kbd>
 
-- Vous serez automatiquement redirigés vers la liste des tickets ouverts. Pour une documentation avancée sur la recherche dans les tickets, [voir ici](https://docs.github.com/fr/search-github/searching-on-github/searching-issues-and-pull-requests)
+- Vous serez automatiquement redirigés vers la liste des tickets ouverts pour votre société. 
+- Par defaut, seuls les tickets ouverts seront affichés. Pour afficher tous les tickets, enlevez "is:open" de la barre de filtre au dessus de la liste de tickets.
+
+<kbd>![Capture d’écran de 2022-12-01 11-26-42](https://user-images.githubusercontent.com/87069702/205029197-ae77dd64-132d-45ac-ab97-77d92b5432d6.png)</kbd>
+
+- Pour une documentation avancée sur la recherche dans les tickets, [voir ici](https://docs.github.com/fr/search-github/searching-on-github/searching-issues-and-pull-requests)
 
 ## 2. Méthode alternative, si vous n'avez pas accès à GesMAt
 - Sur le site [github.com](https://github.com/fbourgeois24/GesMat-bugtracker) dans le repo "GesMat-bugtracker" puis en cliquant sur "Issues"
