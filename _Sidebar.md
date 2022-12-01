@@ -1,8 +1,7 @@
-# Aide
 ### [Home](/fbourgeois24/GesMat-bugtracker/wiki)
 ### Fonctionnement de GesMat
 * [Connexion à GesMat](/fbourgeois24/GesMat-bugtracker/wiki/Connexion-à-GesMat/)
 * [Connexion à Télégram](/fbourgeois24/GesMat-bugtracker/wiki/Connexion-à-Télégram/)
 ### Tickets pour signaler un bug ou demander une amélioration
 * [Créer un ticket](/fbourgeois24/GesMat-bugtracker/wiki/Créer-un-ticket/)
-* [Suivre et contribuer à un ticket]()
+* [Suivre et contribuer à un ticket](/fbourgeois24/GesMat-bugtracker/wiki/Suivre-et-contribuer-à-un-ticket)
