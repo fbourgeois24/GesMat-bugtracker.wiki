@@ -1,4 +1,4 @@
-### [Home](/fbourgeois24/GesMat-bugtracker/wiki)
+## [Home](/fbourgeois24/GesMat-bugtracker/wiki)
 ### Fonctionnement de GesMat
 * [Connexion à GesMat](/fbourgeois24/GesMat-bugtracker/wiki/Connexion-à-GesMat/)
 * [Connexion à Télégram](/fbourgeois24/GesMat-bugtracker/wiki/Connexion-à-Télégram/)
