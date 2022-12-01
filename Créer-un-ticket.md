@@ -8,8 +8,7 @@ Deux méthodes sont possibles pour créer un ticket
 ## 1. Méthode idéale, depuis GesMat
 - Allez dans GesMat, dans le menu 'A propos', choisissez 'Signaler un problème'.
 
-<kbd>
-</kbd>
+<kbd>![Capture d’écran de 2022-12-01 10-52-59](https://user-images.githubusercontent.com/87069702/205022534-c9a7e84f-05ce-4739-b26c-16cc50a9e67f.png)</kbd>
 
 - Vous serez automatiquement redirigé vers la page de création d'un ticket et le corps sera pré-rempli avec le nom de votre société et votre version de GesMat.
 
@@ -17,6 +16,7 @@ Deux méthodes sont possibles pour créer un ticket
 
 - Vous devez entrer un titre concis qui décrit au mieux le sujet
 - Vous pouvez éventuellement compléter la description (sous les '***') pour ajouter toute information utile.
+- Une fois toutes les informations renseignées, cliquez sur "Submit new issue" en bas à droite.
 
 ## 2. Méthode alternative, si vous n'avez pas accès à GesMat
 - Créez une nouvelle "issue" directement sur le site github [en cliquant ici](https://github.com/fbourgeois24/GesMat-bugtracker/issues/new) ou en allant sur le site [github](https://github.com/fbourgeois24/GesMat-bugtracker), dans le repo "GesMat-bugtracker" puis en cliquant sur "Issues" puis "New issue"
@@ -25,5 +25,6 @@ Deux méthodes sont possibles pour créer un ticket
 
 - Vous devez entrer un titre concis qui décrit au mieux le sujet
 - Contrairement à la méthode idéale ci-dessus, la description ne sera pas pré-remplie et vous devez donc ajouter le nom de votre entreprise et votre version de GesMat (si vous la connaissez) manuellement.
+- Une fois toutes les informations renseignées, cliquez sur "Submit new issue" en bas à droite.
 
 
