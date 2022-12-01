@@ -1,4 +1,3 @@
-# Créer un ticket
 La gestion des tickets se fait par le site [github.com](https://github.com/fbourgeois24/GesMat-bugtracker).
 
 Vous devez disposer d'un compte sur ce site pour y avoir accès. Pour créer un compte, [cliquez ici](https://github.com/signup)
