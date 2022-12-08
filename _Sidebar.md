@@ -5,3 +5,6 @@
 ### Tickets pour signaler un bug ou demander une amélioration
 * [Créer un ticket](/fbourgeois24/GesMat-bugtracker/wiki/Créer-un-ticket/)
 * [Suivre et contribuer à un ticket](/fbourgeois24/GesMat-bugtracker/wiki/Suivre-et-contribuer-à-un-ticket)
+### Autorisations du navigateur
+* [Autoriser les sons](/fbourgeois24/GesMat-bugtracker/wiki/Autoriser-les-sons)
+* [Autoriser les popups](/fbourgeois24/GesMat-bugtracker/wiki/Autoriser-les-popups)
