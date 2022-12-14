@@ -8,5 +8,5 @@
 ### Autorisations du navigateur
 * [Autoriser les sons](/fbourgeois24/GesMat-bugtracker/wiki/Autoriser-les-sons)
 * [Autoriser les popups](/fbourgeois24/GesMat-bugtracker/wiki/Autoriser-les-popups)
-### [Notes de version](/fbourgeois24/GesMat-bugtracker/wiki/Notes_de_version)
+### [Notes de version](/fbourgeois24/GesMat-bugtracker/wiki/Notes-de-version)
 [v1.4.0](/fbourgeois24/GesMat-bugtracker/wiki/v1.4.0)
