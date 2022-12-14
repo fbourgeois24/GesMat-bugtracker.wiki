@@ -9,4 +9,4 @@
 * [Autoriser les sons](/fbourgeois24/GesMat-bugtracker/wiki/Autoriser-les-sons)
 * [Autoriser les popups](/fbourgeois24/GesMat-bugtracker/wiki/Autoriser-les-popups)
 ### Notes de version
-* [v1.4.0](/fbourgeois24/GesMat-bugtracker/wiki/v1.4.0)
+* [v1.4.7](/fbourgeois24/GesMat-bugtracker/wiki/v1.4.7)
