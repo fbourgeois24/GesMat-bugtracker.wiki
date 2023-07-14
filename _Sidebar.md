@@ -11,3 +11,4 @@
 ### Notes de version
 * [v1.4.6](/fbourgeois24/GesMat-bugtracker/wiki/v1.4.6)
 * [v1.4.7](/fbourgeois24/GesMat-bugtracker/wiki/v1.4.7)
+* [v2.0.0](/fbourgeois24/GesMat-bugtracker/wiki/v2.0.0)
