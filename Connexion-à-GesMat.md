@@ -1,5 +1,6 @@
 1. Ouvrez votre navigateur web favori
 2. Entrez l’url suivante : [https://gesmat.local](https://gesmat.local).
+**Cette addresse n'est valable que si vous êtes sur le même réseau que le serveur**. Si ce n'est pas le cas, utilisez l'adresse fournie.
 
 ![image](https://user-images.githubusercontent.com/87069702/204300843-55c69406-b88e-4935-88c8-2a447c5b36ae.png)
 
